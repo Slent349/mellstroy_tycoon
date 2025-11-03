@@ -137,7 +137,7 @@ if (BOT_TOKEN) {
 
     bot.start((ctx) => {
       const tgId = ctx.from && ctx.from.id;
-      const url = process.env.HOST_URL || `http://localhost:3000`; // на деплое пропиши HOST_URL
+      const url = process.env.HOST_URL || `https://mellstroy-tycoon.onrender.com`; // на деплое пропиши HOST_URL
       // web_app откроет URL, и сюда можно добавить ?tgid=...
       ctx.reply("🎰 Добро пожаловать в Melstroy Casino Tycoon!", {
         reply_markup: {
