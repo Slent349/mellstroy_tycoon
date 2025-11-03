@@ -6,7 +6,7 @@ const bodyParser = require("body-parser");
 const cors = require("cors");
 
 const PORT = process.env.PORT || 3000;
-const BOT_TOKEN = process.env.BOT_TOKEN || ""; // <- Вставь токен в env переменную или прямо сюда (не рекомендуется)
+const BOT_TOKEN = process.env.BOT_TOKEN || "8249482389:AAG1yz48bQHq048bGnstmdEPzHxid3e1uK4"; // <- Вставь токен в env переменную или прямо сюда (не рекомендуется)
 
 // --- storage file ---
 const USERS_FILE = path.join(__dirname, "users.json");
