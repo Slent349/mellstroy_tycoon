@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Melstroy Casino Tycoon</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🎰 Melstroy Casino Tycoon</h1>
+
+    <div class="top-row">
+      <div>Игрок ID: <span id="playerId">-</span></div>
+      <div>💰 Баланс: <span id="balance">0</span></div>
+      <div>⏱ CPS: <span id="cps">0</span></div>
+    </div>
+
+    <div class="game-area">
+      <button id="tapBtn" class="tap-btn">ТАПАЙ 💥</button>
+      <div id="tapAnim" class="tap-anim"></div>
+    </div>
+
+    <div class="shop">
+      <h2>Магазин апгрейдов</h2>
+      <div id="shopItems"></div>
+    </div>
+
+    <div class="controls">
+      <button id="saveBtn">Сохранить на сервер</button>
+      <button id="loadBtn">Загрузить с сервера</button>
+      <button id="resetBtn">Сброс (локально)</button>
+    </div>
+
+    <p class="note">Если ты открыл WebApp из Telegram — в URL будет ?tgid=YOUR_ID — используем его как идентификатор.</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
